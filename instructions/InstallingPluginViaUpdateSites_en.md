@@ -8,7 +8,7 @@ Adding plugins to Fiji can be easily done using a feature called "Update Sites".
 
 ## Adding a Plugin
 
-Selecting [Help > Update] from the menu displays the ImageJ Updater window. If any updates are listed there as needed at this point, first perform the update as much as possible and restart Fiji before adding the plugin below (for this update procedure, see [How to Keep Fiji Up to Date](UpdatingFiji.md)). Updating existing plugins and adding a new plugin can be done at the same time, but if any error occurs after the update, it becomes harder to tell what caused it, so it is better to perform the two operations separately.
+Selecting [Help > Update] from the menu displays the ImageJ Updater window. If any updates are listed there as needed at this point, first perform the update as much as possible and restart Fiji before adding the plugin below (for this update procedure, see [How to Keep Fiji Up to Date](UpdatingFiji_en.md)). Updating existing plugins and adding a new plugin can be done at the same time, but if any error occurs after the update, it becomes harder to tell what caused it, so it is better to perform the two operations separately.
 
 Now, if no update is needed, the ImageJ Updater should show nothing listed, as in Figure 1.
 
